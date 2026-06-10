@@ -1,0 +1,18 @@
+apiVersion: asset.sap/v1
+kind: Asset
+type: cap-app
+metadata:
+  name: hana-partitioning-advisor-cap
+  version: 1.0.0
+
+components:
+  - name: srv
+    buildPath: .
+    outputPath: gen/srv
+    provides:
+      endpoints:
+        - path: /odata/v4
+          port: 4004
+          protocol: http
+      protocols: [odata-v4, rest]
+    port: 4004

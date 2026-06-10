@@ -1,0 +1,11 @@
+apiVersion: solution.sap/v1
+kind: Solution
+
+metadata:
+  name: hana-partitioning-advisor-c473e
+  version: 1.0.0
+  description: AI-driven HANA table partitioning advisor with a CAP + React dashboard for governance, alerting, and findings history.
+
+assets:
+  - ref: ./assets/hana-partitioning-advisor-agent/asset.yaml
+  - ref: ./assets/hana-partitioning-advisor-cap/asset.yaml
