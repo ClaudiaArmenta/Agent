@@ -1,0 +1,57 @@
+{
+  "summary": {
+    "total": 7,
+    "passed": 7,
+    "failed": 0,
+    "score": 100,
+    "coverage": 35.42
+  },
+  "sections": [
+    {
+      "name": "CAP Tests",
+      "marker": "cap_tests",
+      "total": 7,
+      "passed": 7,
+      "failed": 0,
+      "skipped": 0,
+      "score": 100,
+      "tests": [
+        {
+          "name": "Password masking should not expose password on read",
+          "outcome": "passed",
+          "duration": 0.027
+        },
+        {
+          "name": "Password masking should not expose password on single entity read",
+          "outcome": "passed",
+          "duration": 0.003
+        },
+        {
+          "name": "Connection deactivation should block DELETE of active connection",
+          "outcome": "passed",
+          "duration": 0.004
+        },
+        {
+          "name": "Connection deactivation should allow DELETE of inactive connection",
+          "outcome": "passed",
+          "duration": 0.004
+        },
+        {
+          "name": "Findings payload validation should reject invalid JSON payload",
+          "outcome": "passed",
+          "duration": 0.004
+        },
+        {
+          "name": "Findings payload validation should accept valid JSON payload and persist it",
+          "outcome": "passed",
+          "duration": 0.003
+        },
+        {
+          "name": "Findings payload validation should reject missing payload",
+          "outcome": "passed",
+          "duration": 0
+        }
+      ]
+    }
+  ]
+}

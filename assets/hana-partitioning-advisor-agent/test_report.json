@@ -1,0 +1,337 @@
+{
+  "summary": {
+    "total": 59,
+    "passed": 59,
+    "failed": 0,
+    "score": 100.0
+  },
+  "sections": [
+    {
+      "name": "Structure Tests",
+      "marker": "structure",
+      "total": 0,
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "score": 0.0,
+      "tests": []
+    },
+    {
+      "name": "Server Tests",
+      "marker": "server",
+      "total": 0,
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "score": 0.0,
+      "tests": []
+    },
+    {
+      "name": "Agent Tests",
+      "marker": "agent_tests",
+      "total": 59,
+      "passed": 59,
+      "failed": 0,
+      "skipped": 0,
+      "score": 100.0,
+      "tests": [
+        {
+          "name": "test_get_model_name_returns_string",
+          "outcome": "passed",
+          "duration": 3.4778
+        },
+        {
+          "name": "test_get_temperature_returns_float",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_get_system_prompt_contains_key_instructions",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_get_system_prompt_mentions_not_for_execution",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_agent_response_dataclass_fields",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_all_six_tools_importable",
+          "outcome": "passed",
+          "duration": 0.0235
+        },
+        {
+          "name": "test_all_tools_have_name_attribute",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_at_risk_partition_detected",
+          "outcome": "passed",
+          "duration": 0.0072
+        },
+        {
+          "name": "test_projection_computed_with_two_snapshots",
+          "outcome": "passed",
+          "duration": 0.0035
+        },
+        {
+          "name": "test_projection_unavailable_with_one_snapshot",
+          "outcome": "passed",
+          "duration": 0.0035
+        },
+        {
+          "name": "test_cap_unreachable_does_not_block_result",
+          "outcome": "passed",
+          "duration": 0.0036
+        },
+        {
+          "name": "test_no_connection_returns_error",
+          "outcome": "passed",
+          "duration": 0.0007
+        },
+        {
+          "name": "test_m5_achieved_log_emitted",
+          "outcome": "passed",
+          "duration": 0.0039
+        },
+        {
+          "name": "test_returns_structured_json",
+          "outcome": "passed",
+          "duration": 0.0025
+        },
+        {
+          "name": "test_filters_by_schema",
+          "outcome": "passed",
+          "duration": 0.0024
+        },
+        {
+          "name": "test_no_connection_returns_error",
+          "outcome": "passed",
+          "duration": 0.0008
+        },
+        {
+          "name": "test_candidacy_score_computed",
+          "outcome": "passed",
+          "duration": 0.0022
+        },
+        {
+          "name": "test_m2_achieved_log_emitted",
+          "outcome": "passed",
+          "duration": 0.0023
+        },
+        {
+          "name": "test_success_returns_connected_status",
+          "outcome": "passed",
+          "duration": 0.0036
+        },
+        {
+          "name": "test_auth_failure_returns_error_json",
+          "outcome": "passed",
+          "duration": 0.0019
+        },
+        {
+          "name": "test_connection_error_returns_connection_error_type",
+          "outcome": "passed",
+          "duration": 0.0019
+        },
+        {
+          "name": "test_missing_hdbcli_returns_dependency_error",
+          "outcome": "passed",
+          "duration": 0.0015
+        },
+        {
+          "name": "test_m1_achieved_log_emitted",
+          "outcome": "passed",
+          "duration": 0.003
+        },
+        {
+          "name": "test_agent_invokes_tools_and_returns_structured_response",
+          "outcome": "passed",
+          "duration": 0.0039
+        },
+        {
+          "name": "test_agent_stream_yields_processing_then_complete",
+          "outcome": "passed",
+          "duration": 0.0013
+        },
+        {
+          "name": "test_constants_are_hardcoded",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_min_thresholds_have_defaults",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_ddl_hash",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_ddl_range",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_ddl_roundrobin",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_ddl_multilevel_uses_two_columns",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_select_strategy_low_frequency_not_dominant",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_select_strategy_range_type",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_candidacy_reason_empty_cols",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_candidacy_score_zero_for_small_table",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_extract_filter_columns_empty_input",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_extract_filter_columns_with_data",
+          "outcome": "passed",
+          "duration": 0.0003
+        },
+        {
+          "name": "test_balanced_partitions_not_flagged",
+          "outcome": "passed",
+          "duration": 0.0053
+        },
+        {
+          "name": "test_skewed_table_detected",
+          "outcome": "passed",
+          "duration": 0.0021
+        },
+        {
+          "name": "test_ddl_rebalancing_generated_for_skewed_table",
+          "outcome": "passed",
+          "duration": 0.0021
+        },
+        {
+          "name": "test_partition_metrics_include_deviation_pct",
+          "outcome": "passed",
+          "duration": 0.0023
+        },
+        {
+          "name": "test_no_connection_returns_error",
+          "outcome": "passed",
+          "duration": 0.0008
+        },
+        {
+          "name": "test_m4_achieved_log_emitted",
+          "outcome": "passed",
+          "duration": 0.0024
+        },
+        {
+          "name": "test_success_returns_persisted_status",
+          "outcome": "passed",
+          "duration": 0.0019
+        },
+        {
+          "name": "test_connect_error_returns_persistence_failed",
+          "outcome": "passed",
+          "duration": 0.0013
+        },
+        {
+          "name": "test_http_error_returns_persistence_failed",
+          "outcome": "passed",
+          "duration": 0.0016
+        },
+        {
+          "name": "test_post_called_with_correct_url",
+          "outcome": "passed",
+          "duration": 0.0016
+        },
+        {
+          "name": "test_unknown_id_fallback",
+          "outcome": "passed",
+          "duration": 0.0016
+        },
+        {
+          "name": "test_returns_full_recommendation_structure",
+          "outcome": "passed",
+          "duration": 0.0026
+        },
+        {
+          "name": "test_ddl_preview_contains_human_review_marker",
+          "outcome": "passed",
+          "duration": 0.0021
+        },
+        {
+          "name": "test_strategy_is_valid_enum_value",
+          "outcome": "passed",
+          "duration": 0.0022
+        },
+        {
+          "name": "test_sap_note_references_non_empty",
+          "outcome": "passed",
+          "duration": 0.002
+        },
+        {
+          "name": "test_no_connection_returns_error",
+          "outcome": "passed",
+          "duration": 0.0007
+        },
+        {
+          "name": "test_m3_achieved_log_emitted",
+          "outcome": "passed",
+          "duration": 0.0025
+        },
+        {
+          "name": "test_hash_strategy_for_equality_filter",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_range_strategy_for_date_filter",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_multilevel_for_mixed_patterns",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_roundrobin_when_no_dominant_filter",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_ddl_contains_not_for_execution",
+          "outcome": "passed",
+          "duration": 0.0002
+        }
+      ],
+      "coverage": 90.2
+    }
+  ]
+}

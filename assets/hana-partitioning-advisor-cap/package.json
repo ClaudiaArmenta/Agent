@@ -1,0 +1,68 @@
+{
+  "name": "hana-partitioning-advisor-cap",
+  "version": "1.0.0",
+  "dependencies": {
+    "@cap-js/sqlite": "^2.4",
+    "@sap/cds": "^9"
+  },
+  "devDependencies": {
+    "@cap-js/cds-test": "^1.0.1",
+    "@sap/cds-dk": "^9.9.2",
+    "jest": "^29"
+  },
+  "scripts": {
+    "start": "cds-serve",
+    "build": "npm run build --workspace=app/react-ui && cds build --production",
+    "test": "jest --testEnvironment node --forceExit --coverage"
+  },
+  "private": true,
+  "cds": {
+    "requires": {
+      "db": {
+        "kind": "sqlite",
+        "credentials": {
+          "url": "db.sqlite"
+        }
+      },
+      "auth": {
+        "kind": "dummy"
+      }
+    },
+    "[development]": {
+      "requires": {
+        "auth": {
+          "kind": "dummy"
+        }
+      }
+    },
+    "[production]": {
+      "requires": {
+        "db": {
+          "kind": "sqlite",
+          "credentials": {
+            "url": ":memory:"
+          }
+        },
+        "auth": {
+          "kind": "dummy"
+        }
+      },
+      "folders": {
+        "app": "app/react-ui/dist"
+      }
+    }
+  },
+  "jest": {
+    "reporters": [
+      "default",
+      "<rootDir>/scripts/test-report-reporter.cjs"
+    ]
+  },
+  "workspaces": [
+    "app/react-ui"
+  ],
+  "allowScripts": {
+    "better-sqlite3@12.10.0": true,
+    "unrs-resolver@1.12.2": true
+  }
+}

@@ -7,6 +7,20 @@ metadata:
 
 type: agent
 
+agentCard:
+  name: hana-partitioning-advisor-agent
+  version: 1.0.0
+  description: >
+    An AI agent that connects to SAP HANA instances to detect partitioning
+    candidates, recommend optimal strategies, identify partition skew, generate
+    human-review DDL, and issue pre-breach alerts with time-to-breach projections.
+
+provides:
+  endpoints:
+    - path: /
+      port: 5000
+      protocol: http
+
 container:
   buildPath: .
   port: 5000

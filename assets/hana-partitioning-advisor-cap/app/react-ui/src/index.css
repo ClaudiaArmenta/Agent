@@ -1,0 +1,12 @@
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: '72', Arial, Helvetica, sans-serif;
+  background: #f5f6f7;
+}
+
+#root {
+  height: 100vh;
+}

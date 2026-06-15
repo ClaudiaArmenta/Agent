@@ -11,7 +11,7 @@ components:
     outputPath: gen/srv
     provides:
       endpoints:
-        - path: /odata/v4
+        - path: /
           port: 4004
           protocol: http
       protocols: [odata-v4, rest]
